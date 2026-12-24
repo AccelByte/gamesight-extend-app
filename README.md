@@ -2,21 +2,9 @@
 
 Connects [AccelByte Gaming Services (AGS)](https://docs.accelbyte.io/gaming-services/) to
 [Gamesight](https://gamesight.io), the marketing attribution platform, as two
-[AGS Extend](https://docs.accelbyte.io/gaming-services/modules/foundations/extend/) apps.
-
-## Why this exists
-
-Gamesight tells a studio which campaigns, creators and channels brought in its players. To do that,
-it needs the game's player events: who registered, who came back, who paid. A studio on AGS would
-otherwise have to send those events from its own game servers, and also remove the data again when
-a player asks for it under GDPR.
-
-These apps do both inside AGS, with no change to the game client or servers:
-
-- **Event pipe** sends registrations, logins and purchases to Gamesight as they happen in AGS, only
-  for players who agreed to it.
-- **GDPR app** exports or deletes a player's Gamesight data whenever the player makes a personal data
-  request or deletes their account in AGS.
+[AGS Extend](https://docs.accelbyte.io/gaming-services/modules/foundations/extend/) apps. They send
+a game's registrations, logins and purchases to Gamesight for players who agreed to it, and export or
+delete a player's Gamesight data on AGS GDPR requests, with no change to the game client or servers.
 
 ## The two apps
 
